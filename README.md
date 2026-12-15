@@ -1,5 +1,5 @@
 # Gibberlic
-Gibberlic is a conlang of around 120 words at the time of initial publishment.
+Gibberlic is a hobby conlang of mine made up of about 120 words.
 
 How to use it:
 

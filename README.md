@@ -3,7 +3,7 @@ Gibberlic is a conlang of around 120 words at the time of initial publishment.
 
 How to use it:
 
-This conlang follows the standard SOV behaviour, but adjectives can go anywhere.
+This conlang follows the standard SVO behaviour, but adjectives can go anywhere.
 
 E.g.
 "U gucku donwaric vlak." means "I have a cat."

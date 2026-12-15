@@ -30,6 +30,7 @@ words = {
     "objects": ["lefe", "kuld", "ruik", "eeix", "fhar", "arek", "fela", "floeur", "keld", "gine", "olth", "agurt", "abur", "gur", "egiua"],
     "conjunctions": ["dir", "lbs", "bie", "vyr", "ie", "ter", "ai"],
     "seasons": ["lyrnb", "abyt", "abier", "oprif"],
+    "celestials": ["aiyb", "nieb", "skie", "alore", "vust"],
 }
 
 words_eng = {
@@ -52,6 +53,7 @@ words_eng = {
     "objects": ["leaf", "tree", "stick", "rock", "chair", "stool", "grass", "flower", "seed", "house", "path", "shirt", "pants", "hat", "shoes"],
     "conjunctions": ["for", "and", "nor", "but", "or", "yet", "so"],
     "seasons": ["autumn", "summer", "winter", "spring"],
+    "celestials": ["sun", "moon", "sky", "stars", "planet"],
 }
 
 def lookup_word(target, direction="glib_to_eng"):
